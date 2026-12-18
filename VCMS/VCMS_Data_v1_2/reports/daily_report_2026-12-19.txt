@@ -1,0 +1,9 @@
+PAWVET VETERINARY CENTRE
+DAILY SUMMARY REPORT
+Date: 2026-12-19
+==========================================
+Completed appointments: 12
+Emergency arrivals: 3
+Completed treatments: 12
+Payments collected: RM 839.00
+Outstanding balances (end of selected date): RM 75.00

@@ -1,0 +1,21 @@
+==========================================
+         PAWVET VETERINARY CENTRE
+             PAYMENT RECEIPT
+==========================================
+Receipt No : RCP-8010
+Date       : 2026-12-19
+Pet ID     : PET-112
+Bill / App : BILL-0011 / APP-197
+------------------------------------------
+Services Provided
+Minor Treatment: RM 100.00
+Emergency Surcharge: RM 80.00
+Membership Discount: -RM 0.00
+------------------------------------------
+Total Bill          : RM 180.00
+Payment Received    : RM 180.00
+Total Paid to Date  : RM 180.00
+Outstanding Balance : RM 0.00
+Bill Status         : Paid
+==========================================
+     Thank you for choosing PawVet!

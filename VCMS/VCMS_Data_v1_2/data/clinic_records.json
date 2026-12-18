@@ -1,0 +1,909 @@
+{
+  "version": 1,
+  "owners": {
+    "OWN-501": {
+      "id": "OWN-501",
+      "name": "Tan Ah Kow",
+      "phone": "0000000501",
+      "membership": "Member"
+    },
+    "OWN-502": {
+      "id": "OWN-502",
+      "name": "Demo Owner 502",
+      "phone": "0000000502",
+      "membership": "Non-Member"
+    },
+    "OWN-503": {
+      "id": "OWN-503",
+      "name": "Demo Owner 503",
+      "phone": "0000000503",
+      "membership": "Member"
+    },
+    "OWN-504": {
+      "id": "OWN-504",
+      "name": "Demo Owner 504",
+      "phone": "0000000504",
+      "membership": "Non-Member"
+    },
+    "OWN-505": {
+      "id": "OWN-505",
+      "name": "Demo Owner 505",
+      "phone": "0000000505",
+      "membership": "Member"
+    },
+    "OWN-506": {
+      "id": "OWN-506",
+      "name": "Demo Owner 506",
+      "phone": "0000000506",
+      "membership": "Non-Member"
+    },
+    "OWN-507": {
+      "id": "OWN-507",
+      "name": "Demo Owner 507",
+      "phone": "0000000507",
+      "membership": "Member"
+    },
+    "OWN-508": {
+      "id": "OWN-508",
+      "name": "Demo Owner 508",
+      "phone": "0000000508",
+      "membership": "Non-Member"
+    }
+  },
+  "pets": {
+    "PET-101": {
+      "id": "PET-101",
+      "owner_id": "OWN-501",
+      "name": "Rex",
+      "species": "Dog",
+      "age": 4,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Fictional emergency visit completed."
+    },
+    "PET-102": {
+      "id": "PET-102",
+      "owner_id": "OWN-501",
+      "name": "Milo",
+      "species": "Cat",
+      "age": 3,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-103": {
+      "id": "PET-103",
+      "owner_id": "OWN-502",
+      "name": "Luna",
+      "species": "Dog",
+      "age": 4,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-104": {
+      "id": "PET-104",
+      "owner_id": "OWN-502",
+      "name": "Bella",
+      "species": "Cat",
+      "age": 5,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-105": {
+      "id": "PET-105",
+      "owner_id": "OWN-503",
+      "name": "Coco",
+      "species": "Dog",
+      "age": 6,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-106": {
+      "id": "PET-106",
+      "owner_id": "OWN-503",
+      "name": "Max",
+      "species": "Cat",
+      "age": 2,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-107": {
+      "id": "PET-107",
+      "owner_id": "OWN-504",
+      "name": "Nala",
+      "species": "Dog",
+      "age": 3,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-108": {
+      "id": "PET-108",
+      "owner_id": "OWN-504",
+      "name": "Charlie",
+      "species": "Cat",
+      "age": 4,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-109": {
+      "id": "PET-109",
+      "owner_id": "OWN-505",
+      "name": "Snowy",
+      "species": "Dog",
+      "age": 5,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-110": {
+      "id": "PET-110",
+      "owner_id": "OWN-505",
+      "name": "Oreo",
+      "species": "Cat",
+      "age": 6,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-111": {
+      "id": "PET-111",
+      "owner_id": "OWN-506",
+      "name": "Lucky",
+      "species": "Dog",
+      "age": 2,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-112": {
+      "id": "PET-112",
+      "owner_id": "OWN-506",
+      "name": "Simba",
+      "species": "Cat",
+      "age": 3,
+      "history": "Fictional demo record; not a clinical recommendation.\n2026-12-19: Demo visit completed."
+    },
+    "PET-113": {
+      "id": "PET-113",
+      "owner_id": "OWN-507",
+      "name": "Mochi",
+      "species": "Dog",
+      "age": 4,
+      "history": "Fictional demo record; not a clinical recommendation."
+    },
+    "PET-114": {
+      "id": "PET-114",
+      "owner_id": "OWN-507",
+      "name": "Kiwi",
+      "species": "Cat",
+      "age": 5,
+      "history": "Fictional demo record; not a clinical recommendation."
+    },
+    "PET-115": {
+      "id": "PET-115",
+      "owner_id": "OWN-508",
+      "name": "Biscuit",
+      "species": "Dog",
+      "age": 6,
+      "history": "Fictional demo record; not a clinical recommendation."
+    },
+    "PET-116": {
+      "id": "PET-116",
+      "owner_id": "OWN-508",
+      "name": "Pepper",
+      "species": "Cat",
+      "age": 2,
+      "history": "Fictional demo record; not a clinical recommendation."
+    }
+  },
+  "appointments": {
+    "APP-187": {
+      "id": "APP-187",
+      "pet_id": "PET-102",
+      "date": "2026-12-19",
+      "slot": "09:00 AM",
+      "service": "General Consultation",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.080333",
+      "arrival_at": "2026-12-19T04:34:48.080757",
+      "completed_at": "2026-12-19T04:34:48.081758",
+      "treatment_started_at": "2026-12-19T04:34:48.081241"
+    },
+    "APP-188": {
+      "id": "APP-188",
+      "pet_id": "PET-103",
+      "date": "2026-12-19",
+      "slot": "09:00 AM",
+      "service": "Vaccination",
+      "vet": "Dr. Wong (General)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.082646",
+      "arrival_at": "2026-12-19T04:34:48.083052",
+      "completed_at": "2026-12-19T04:34:48.084062",
+      "treatment_started_at": "2026-12-19T04:34:48.083522"
+    },
+    "APP-189": {
+      "id": "APP-189",
+      "pet_id": "PET-104",
+      "date": "2026-12-19",
+      "slot": "09:00 AM",
+      "service": "Minor Treatment",
+      "vet": "Dr. Tan (Feline)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.084943",
+      "arrival_at": "2026-12-19T04:34:48.085637",
+      "completed_at": "2026-12-19T04:34:48.086618",
+      "treatment_started_at": "2026-12-19T04:34:48.086118"
+    },
+    "APP-190": {
+      "id": "APP-190",
+      "pet_id": "PET-105",
+      "date": "2026-12-19",
+      "slot": "09:30 AM",
+      "service": "Follow-up Consultation",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.087405",
+      "arrival_at": "2026-12-19T04:34:48.087785",
+      "completed_at": "2026-12-19T04:34:48.088839",
+      "treatment_started_at": "2026-12-19T04:34:48.088390"
+    },
+    "APP-191": {
+      "id": "APP-191",
+      "pet_id": "PET-106",
+      "date": "2026-12-19",
+      "slot": "09:30 AM",
+      "service": "General Consultation",
+      "vet": "Dr. Wong (General)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.089623",
+      "arrival_at": "2026-12-19T04:34:48.090033",
+      "completed_at": "2026-12-19T04:34:48.090900",
+      "treatment_started_at": "2026-12-19T04:34:48.090445"
+    },
+    "APP-192": {
+      "id": "APP-192",
+      "pet_id": "PET-107",
+      "date": "2026-12-19",
+      "slot": "09:30 AM",
+      "service": "Vaccination",
+      "vet": "Dr. Tan (Feline)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.091230",
+      "arrival_at": "2026-12-19T04:34:48.091595",
+      "completed_at": "2026-12-19T04:34:48.092409",
+      "treatment_started_at": "2026-12-19T04:34:48.091979"
+    },
+    "APP-193": {
+      "id": "APP-193",
+      "pet_id": "PET-108",
+      "date": "2026-12-19",
+      "slot": "10:00 AM",
+      "service": "Minor Treatment",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.093133",
+      "arrival_at": "2026-12-19T04:34:48.093509",
+      "completed_at": "2026-12-19T04:34:48.094352",
+      "treatment_started_at": "2026-12-19T04:34:48.093915"
+    },
+    "APP-194": {
+      "id": "APP-194",
+      "pet_id": "PET-109",
+      "date": "2026-12-19",
+      "slot": "10:00 AM",
+      "service": "Follow-up Consultation",
+      "vet": "Dr. Wong (General)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.095095",
+      "arrival_at": "2026-12-19T04:34:48.095490",
+      "completed_at": "2026-12-19T04:34:48.096367",
+      "treatment_started_at": "2026-12-19T04:34:48.095878"
+    },
+    "APP-195": {
+      "id": "APP-195",
+      "pet_id": "PET-110",
+      "date": "2026-12-19",
+      "slot": "10:00 AM",
+      "service": "General Consultation",
+      "vet": "Dr. Tan (Feline)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.097219",
+      "arrival_at": "2026-12-19T04:34:48.097644",
+      "completed_at": "2026-12-19T04:34:48.098609",
+      "treatment_started_at": "2026-12-19T04:34:48.098105"
+    },
+    "APP-196": {
+      "id": "APP-196",
+      "pet_id": "PET-111",
+      "date": "2026-12-19",
+      "slot": "10:30 AM",
+      "service": "Vaccination",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": false,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.099591",
+      "arrival_at": "2026-12-19T04:34:48.100027",
+      "completed_at": "2026-12-19T04:34:48.101064",
+      "treatment_started_at": "2026-12-19T04:34:48.100492"
+    },
+    "APP-197": {
+      "id": "APP-197",
+      "pet_id": "PET-112",
+      "date": "2026-12-19",
+      "slot": "",
+      "service": "Minor Treatment",
+      "vet": "Dr. Wong (General)",
+      "emergency": true,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.102204",
+      "arrival_at": "2026-12-19T04:34:48.102294",
+      "completed_at": "2026-12-19T04:34:48.103382",
+      "treatment_started_at": "2026-12-19T04:34:48.102781"
+    },
+    "APP-198": {
+      "id": "APP-198",
+      "pet_id": "PET-101",
+      "date": "2026-12-19",
+      "slot": "",
+      "service": "General Consultation",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": true,
+      "status": "Completed",
+      "created_at": "2026-12-19T04:34:48.104404",
+      "arrival_at": "2026-12-19T04:34:48.104473",
+      "completed_at": "2026-12-19T04:34:48.105623",
+      "treatment_started_at": "2026-12-19T04:34:48.104856"
+    },
+    "APP-199": {
+      "id": "APP-199",
+      "pet_id": "PET-113",
+      "date": "2026-12-19",
+      "slot": "",
+      "service": "General Consultation",
+      "vet": "",
+      "emergency": true,
+      "status": "Checked-In",
+      "created_at": "2026-12-19T04:34:48.106938",
+      "arrival_at": "2026-12-19T04:34:48.107012",
+      "completed_at": null
+    },
+    "APP-201": {
+      "id": "APP-201",
+      "pet_id": "PET-102",
+      "date": "2026-12-19",
+      "slot": "09:00 AM",
+      "service": "Vaccination",
+      "vet": "Dr. Lee (Surgery)",
+      "emergency": false,
+      "status": "Scheduled",
+      "created_at": "2026-12-19T04:34:48.107381",
+      "arrival_at": null,
+      "completed_at": null
+    },
+    "APP-202": {
+      "id": "APP-202",
+      "pet_id": "PET-108",
+      "date": "2026-12-19",
+      "slot": "09:00 AM",
+      "service": "General Consultation",
+      "vet": "Dr. Wong (General)",
+      "emergency": false,
+      "status": "Checked-In",
+      "created_at": "2026-12-19T04:34:48.107744",
+      "arrival_at": "2026-12-19T04:34:48.108135",
+      "completed_at": null
+    }
+  },
+  "treatments": {
+    "APP-187": {
+      "app_id": "APP-187",
+      "pet_id": "PET-102",
+      "vet": "Dr. Lee (Surgery)",
+      "service": "General Consultation",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.081758"
+    },
+    "APP-188": {
+      "app_id": "APP-188",
+      "pet_id": "PET-103",
+      "vet": "Dr. Wong (General)",
+      "service": "Vaccination",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.084062"
+    },
+    "APP-189": {
+      "app_id": "APP-189",
+      "pet_id": "PET-104",
+      "vet": "Dr. Tan (Feline)",
+      "service": "Minor Treatment",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.086618"
+    },
+    "APP-190": {
+      "app_id": "APP-190",
+      "pet_id": "PET-105",
+      "vet": "Dr. Lee (Surgery)",
+      "service": "Follow-up Consultation",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.088839"
+    },
+    "APP-191": {
+      "app_id": "APP-191",
+      "pet_id": "PET-106",
+      "vet": "Dr. Wong (General)",
+      "service": "General Consultation",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.090900"
+    },
+    "APP-192": {
+      "app_id": "APP-192",
+      "pet_id": "PET-107",
+      "vet": "Dr. Tan (Feline)",
+      "service": "Vaccination",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.092409"
+    },
+    "APP-193": {
+      "app_id": "APP-193",
+      "pet_id": "PET-108",
+      "vet": "Dr. Lee (Surgery)",
+      "service": "Minor Treatment",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.094352"
+    },
+    "APP-194": {
+      "app_id": "APP-194",
+      "pet_id": "PET-109",
+      "vet": "Dr. Wong (General)",
+      "service": "Follow-up Consultation",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.096367"
+    },
+    "APP-195": {
+      "app_id": "APP-195",
+      "pet_id": "PET-110",
+      "vet": "Dr. Tan (Feline)",
+      "service": "General Consultation",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.098609"
+    },
+    "APP-196": {
+      "app_id": "APP-196",
+      "pet_id": "PET-111",
+      "vet": "Dr. Lee (Surgery)",
+      "service": "Vaccination",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.101064"
+    },
+    "APP-197": {
+      "app_id": "APP-197",
+      "pet_id": "PET-112",
+      "vet": "Dr. Wong (General)",
+      "service": "Minor Treatment",
+      "notes": "Demo visit completed.",
+      "completed_at": "2026-12-19T04:34:48.103382"
+    },
+    "APP-198": {
+      "app_id": "APP-198",
+      "pet_id": "PET-101",
+      "vet": "Dr. Lee (Surgery)",
+      "service": "General Consultation",
+      "notes": "Fictional emergency visit completed.",
+      "completed_at": "2026-12-19T04:34:48.105623"
+    }
+  },
+  "inventory": {
+    "MED-001": {
+      "id": "MED-001",
+      "name": "Paracetamol",
+      "price": 50,
+      "stock": 50,
+      "minimum": 20
+    },
+    "MED-002": {
+      "id": "MED-002",
+      "name": "Amoxicillin",
+      "price": 400,
+      "stock": 15,
+      "minimum": 10
+    },
+    "MED-003": {
+      "id": "MED-003",
+      "name": "Meloxicam",
+      "price": 1250,
+      "stock": 2,
+      "minimum": 5
+    },
+    "MED-004": {
+      "id": "MED-004",
+      "name": "Ivermectin",
+      "price": 900,
+      "stock": 3,
+      "minimum": 8
+    },
+    "MED-005": {
+      "id": "MED-005",
+      "name": "Doxycycline",
+      "price": 550,
+      "stock": 4,
+      "minimum": 10
+    }
+  },
+  "bills": {
+    "APP-187": {
+      "id": "BILL-0001",
+      "app_id": "APP-187",
+      "pet_id": "PET-102",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 0,
+      "discount_cents": 500,
+      "created_at": "2026-12-19T04:34:48.081310",
+      "items": []
+    },
+    "APP-188": {
+      "id": "BILL-0002",
+      "app_id": "APP-188",
+      "pet_id": "PET-103",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.083618",
+      "items": []
+    },
+    "APP-189": {
+      "id": "BILL-0003",
+      "app_id": "APP-189",
+      "pet_id": "PET-104",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.086208",
+      "items": []
+    },
+    "APP-190": {
+      "id": "BILL-0004",
+      "app_id": "APP-190",
+      "pet_id": "PET-105",
+      "service": "Follow-up Consultation",
+      "service_cents": 3000,
+      "surcharge_cents": 0,
+      "discount_cents": 300,
+      "created_at": "2026-12-19T04:34:48.088454",
+      "items": []
+    },
+    "APP-191": {
+      "id": "BILL-0005",
+      "app_id": "APP-191",
+      "pet_id": "PET-106",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 0,
+      "discount_cents": 500,
+      "created_at": "2026-12-19T04:34:48.090511",
+      "items": []
+    },
+    "APP-192": {
+      "id": "BILL-0006",
+      "app_id": "APP-192",
+      "pet_id": "PET-107",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.092046",
+      "items": []
+    },
+    "APP-193": {
+      "id": "BILL-0007",
+      "app_id": "APP-193",
+      "pet_id": "PET-108",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.093982",
+      "items": []
+    },
+    "APP-194": {
+      "id": "BILL-0008",
+      "app_id": "APP-194",
+      "pet_id": "PET-109",
+      "service": "Follow-up Consultation",
+      "service_cents": 3000,
+      "surcharge_cents": 0,
+      "discount_cents": 300,
+      "created_at": "2026-12-19T04:34:48.095945",
+      "items": []
+    },
+    "APP-195": {
+      "id": "BILL-0009",
+      "app_id": "APP-195",
+      "pet_id": "PET-110",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 0,
+      "discount_cents": 500,
+      "created_at": "2026-12-19T04:34:48.098195",
+      "items": []
+    },
+    "APP-196": {
+      "id": "BILL-0010",
+      "app_id": "APP-196",
+      "pet_id": "PET-111",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.100568",
+      "items": []
+    },
+    "APP-197": {
+      "id": "BILL-0011",
+      "app_id": "APP-197",
+      "pet_id": "PET-112",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 8000,
+      "discount_cents": 0,
+      "created_at": "2026-12-19T04:34:48.102877",
+      "items": []
+    },
+    "APP-198": {
+      "id": "BILL-0012",
+      "app_id": "APP-198",
+      "pet_id": "PET-101",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 8000,
+      "discount_cents": 500,
+      "created_at": "2026-12-19T04:34:48.104924",
+      "items": [
+        {
+          "med_id": "MED-002",
+          "name": "Amoxicillin",
+          "quantity": 10,
+          "unit_price": 400,
+          "added_at": "2026-12-19T04:34:48.105240"
+        }
+      ]
+    }
+  },
+  "payments": {
+    "RCP-8001": {
+      "id": "RCP-8001",
+      "app_id": "APP-187",
+      "bill_id": "BILL-0001",
+      "pet_id": "PET-102",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.082120",
+      "amount": 4500,
+      "total": 4500,
+      "total_paid": 4500,
+      "balance": 0,
+      "status": "Paid",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 0,
+      "discount_cents": 500,
+      "items": []
+    },
+    "RCP-8002": {
+      "id": "RCP-8002",
+      "app_id": "APP-188",
+      "bill_id": "BILL-0002",
+      "pet_id": "PET-103",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.084399",
+      "amount": 6000,
+      "total": 6000,
+      "total_paid": 6000,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8003": {
+      "id": "RCP-8003",
+      "app_id": "APP-189",
+      "bill_id": "BILL-0003",
+      "pet_id": "PET-104",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.086926",
+      "amount": 10000,
+      "total": 10000,
+      "total_paid": 10000,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8004": {
+      "id": "RCP-8004",
+      "app_id": "APP-190",
+      "bill_id": "BILL-0004",
+      "pet_id": "PET-105",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.089156",
+      "amount": 2700,
+      "total": 2700,
+      "total_paid": 2700,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Follow-up Consultation",
+      "service_cents": 3000,
+      "surcharge_cents": 0,
+      "discount_cents": 300,
+      "items": []
+    },
+    "RCP-8005": {
+      "id": "RCP-8005",
+      "app_id": "APP-192",
+      "bill_id": "BILL-0006",
+      "pet_id": "PET-107",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.092690",
+      "amount": 3000,
+      "total": 6000,
+      "total_paid": 3000,
+      "balance": 3000,
+      "status": "Partially Paid",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8006": {
+      "id": "RCP-8006",
+      "app_id": "APP-193",
+      "bill_id": "BILL-0007",
+      "pet_id": "PET-108",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.094641",
+      "amount": 10000,
+      "total": 10000,
+      "total_paid": 10000,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8007": {
+      "id": "RCP-8007",
+      "app_id": "APP-194",
+      "bill_id": "BILL-0008",
+      "pet_id": "PET-109",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.096728",
+      "amount": 2700,
+      "total": 2700,
+      "total_paid": 2700,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Follow-up Consultation",
+      "service_cents": 3000,
+      "surcharge_cents": 0,
+      "discount_cents": 300,
+      "items": []
+    },
+    "RCP-8008": {
+      "id": "RCP-8008",
+      "app_id": "APP-195",
+      "bill_id": "BILL-0009",
+      "pet_id": "PET-110",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.098973",
+      "amount": 4500,
+      "total": 4500,
+      "total_paid": 4500,
+      "balance": 0,
+      "status": "Paid",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 0,
+      "discount_cents": 500,
+      "items": []
+    },
+    "RCP-8009": {
+      "id": "RCP-8009",
+      "app_id": "APP-196",
+      "bill_id": "BILL-0010",
+      "pet_id": "PET-111",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.101448",
+      "amount": 6000,
+      "total": 6000,
+      "total_paid": 6000,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Vaccination",
+      "service_cents": 6000,
+      "surcharge_cents": 0,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8010": {
+      "id": "RCP-8010",
+      "app_id": "APP-197",
+      "bill_id": "BILL-0011",
+      "pet_id": "PET-112",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.103764",
+      "amount": 18000,
+      "total": 18000,
+      "total_paid": 18000,
+      "balance": 0,
+      "status": "Paid",
+      "service": "Minor Treatment",
+      "service_cents": 10000,
+      "surcharge_cents": 8000,
+      "discount_cents": 0,
+      "items": []
+    },
+    "RCP-8011": {
+      "id": "RCP-8011",
+      "app_id": "APP-198",
+      "bill_id": "BILL-0012",
+      "pet_id": "PET-101",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.105945",
+      "amount": 5000,
+      "total": 16500,
+      "total_paid": 5000,
+      "balance": 11500,
+      "status": "Partially Paid",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 8000,
+      "discount_cents": 500,
+      "items": [
+        {
+          "med_id": "MED-002",
+          "name": "Amoxicillin",
+          "quantity": 10,
+          "unit_price": 400,
+          "added_at": "2026-12-19T04:34:48.105240"
+        }
+      ]
+    },
+    "RCP-8012": {
+      "id": "RCP-8012",
+      "app_id": "APP-198",
+      "bill_id": "BILL-0012",
+      "pet_id": "PET-101",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T04:34:48.106383",
+      "amount": 11500,
+      "total": 16500,
+      "total_paid": 16500,
+      "balance": 0,
+      "status": "Paid",
+      "service": "General Consultation",
+      "service_cents": 5000,
+      "surcharge_cents": 8000,
+      "discount_cents": 500,
+      "items": [
+        {
+          "med_id": "MED-002",
+          "name": "Amoxicillin",
+          "quantity": 10,
+          "unit_price": 400,
+          "added_at": "2026-12-19T04:34:48.105240"
+        }
+      ]
+    }
+  },
+  "counters": {
+    "APP": 203,
+    "BILL": 13,
+    "RCP": 8013
+  },
+  "demo_date": "2026-12-19"
+}

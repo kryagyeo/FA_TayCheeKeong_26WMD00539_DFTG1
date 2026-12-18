@@ -1,0 +1,20 @@
+==========================================
+         PAWVET VETERINARY CENTRE
+             PAYMENT RECEIPT
+==========================================
+Receipt No : RCP-8007
+Date       : 2026-12-19
+Pet ID     : PET-109
+Bill / App : BILL-0008 / APP-194
+------------------------------------------
+Services Provided
+Follow-up Consultation: RM 30.00
+Membership Discount: -RM 3.00
+------------------------------------------
+Total Bill          : RM 27.00
+Payment Received    : RM 27.00
+Total Paid to Date  : RM 27.00
+Outstanding Balance : RM 0.00
+Bill Status         : Paid
+==========================================
+     Thank you for choosing PawVet!
